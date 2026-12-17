@@ -1,0 +1,20 @@
+
+--- custom
+opened https://lavish.example.test/session/ad3598f74369de30 on 17487
+> sync configured port 17487
+lavish-axi --version host=wrong.invalid port=17487
+lavish-axi reply host=127.0.0.1 port=17487
+POST http://127.0.0.1:17487/api/ad3598f74369de30/agent-reply HTTP 200
+exit 0 
+persisted agent messages: ['sync reply']
+> staged configured port 17487
+sending custom feedback on 17487
+lavish-axi --version host=127.0.0.1 port=17487
+lavish-axi reply host=127.0.0.1 port=17487
+POST http://127.0.0.1:17487/api/ad3598f74369de30/agent-reply HTTP 200
+lavish-axi poll host=127.0.0.1 port=17487
+GET http://127.0.0.1:17487/api/poll HTTP 200
+exit 0   status: feedback
+  "",custom feedback,"",message,""
+persisted agent messages: ['sync reply', 'staged reply']
+server stopped -15

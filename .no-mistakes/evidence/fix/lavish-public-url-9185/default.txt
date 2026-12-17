@@ -1,0 +1,20 @@
+
+--- default
+opened https://lavish.example.test/session/ad3598f74369de30 on 4387
+> sync configured port None
+lavish-axi --version host=wrong.invalid port=undefined
+lavish-axi reply host=127.0.0.1 port=4387
+POST http://127.0.0.1:4387/api/ad3598f74369de30/agent-reply HTTP 200
+exit 0 
+persisted agent messages: ['sync reply']
+> staged configured port None
+sending default feedback on 4387
+lavish-axi --version host=127.0.0.1 port=4387
+lavish-axi reply host=127.0.0.1 port=4387
+POST http://127.0.0.1:4387/api/ad3598f74369de30/agent-reply HTTP 200
+lavish-axi poll host=127.0.0.1 port=4387
+GET http://127.0.0.1:4387/api/poll HTTP 200
+exit 0   status: feedback
+  "",default feedback,"",message,""
+persisted agent messages: ['sync reply', 'staged reply']
+server stopped -15

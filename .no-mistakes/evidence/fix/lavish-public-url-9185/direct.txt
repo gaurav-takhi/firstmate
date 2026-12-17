@@ -1,0 +1,39 @@
+
+--- direct
+opened https://lavish.example.test/session/ad3598f74369de30 on 17487
+saved 127.0.0.1 18487
+> plain configured port 17487
+sending direct-127.0.0.1 on 18487
+lavish-axi poll host=127.0.0.1 port=18487
+lavish-axi server host=127.0.0.1 port=18487
+GET http://127.0.0.1:18487/api/poll HTTP 200
+exit 0   status: feedback
+  "",direct-127.0.0.1,"",message,""
+saved 127.0.0.2 18487
+> plain configured port 17487
+sending direct-127.0.0.2 on 18487
+lavish-axi poll host=127.0.0.2 port=18487
+GET http://127.0.0.1:18487/api/poll HTTP 200
+exit 0   status: feedback
+  "",direct-127.0.0.2,"",message,""
+saved localhost 18487
+> plain configured port 17487
+sending direct-localhost on 18487
+lavish-axi poll host=localhost port=18487
+GET http://localhost:18487/api/poll HTTP 200
+exit 0   status: feedback
+  "",direct-localhost,"",message,""
+saved [0:0:0:0:0:0:0:1] 18487
+> staged configured port 17487
+sending direct-[0:0:0:0:0:0:0:1] on 18487
+lavish-axi --version host=0:0:0:0:0:0:0:1 port=18487
+lavish-axi reply host=0:0:0:0:0:0:0:1 port=18487
+POST http://[::1]:18487/api/ad3598f74369de30/agent-reply HTTP 200
+lavish-axi poll host=0:0:0:0:0:0:0:1 port=18487
+GET http://[::1]:18487/api/poll HTTP 200
+exit 0   status: feedback
+  "","direct-[0:0:0:0:0:0:0:1]","",message,""
+persisted agent messages: ['staged reply']
+server stopped -15
+server stopped -15
+2026-12-17T13:25:00.540Z [lavish] WARNING: Could not bind 127.0.0.2:18487 (EADDRNOTAVAIL: that address is not on this machine right now); Lavish is not reachable at that address. Lavish remains available on 127.0.0.1, [::1] and keeps retrying 127.0.0.2 in the background.

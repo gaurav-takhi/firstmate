@@ -1,0 +1,24 @@
+
+--- reject
+opened https://lavish.example.test/session/ad3598f74369de30 on 17487
+> reject configured port 17487
+exit 1 cannot read Lavish session store
+error: cannot resolve the board server from its Lavish session: {run-worktree}/.probe/board 评审.html
+reply unchanged, no CLI entry
+> reject configured port 17487
+exit 1 invalid Lavish session store
+error: cannot resolve the board server from its Lavish session: {run-worktree}/.probe/board 评审.html
+reply unchanged, no CLI entry
+> reject configured port 17487
+exit 1 board must have one saved Lavish session
+error: cannot resolve the board server from its Lavish session: {run-worktree}/.probe/board 评审.html
+reply unchanged, no CLI entry
+> reject configured port 17487
+exit 1 invalid saved Lavish session URL
+error: cannot resolve the board server from its Lavish session: {run-worktree}/.probe/board 评审.html
+reply unchanged, no CLI entry
+> reject configured port 65536
+exit 1 invalid local Lavish port
+error: cannot resolve the board server from its Lavish session: {run-worktree}/.probe/board 评审.html
+reply unchanged, no CLI entry
+server stopped -15

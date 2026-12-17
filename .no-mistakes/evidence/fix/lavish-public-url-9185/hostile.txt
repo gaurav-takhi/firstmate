@@ -1,0 +1,43 @@
+
+--- hostile
+opened https://lavish.example.test/session/ad3598f74369de30 on 17487
+saved http://board.invalid:24387
+> staged configured port 17487
+sending local-only-0 on 17487
+lavish-axi --version host=127.0.0.1 port=17487
+lavish-axi reply host=127.0.0.1 port=17487
+POST http://127.0.0.1:17487/api/ad3598f74369de30/agent-reply HTTP 200
+lavish-axi poll host=127.0.0.1 port=17487
+GET http://127.0.0.1:17487/api/poll HTTP 200
+exit 0   status: feedback
+  "",local-only-0,"",message,""
+persisted agent messages: ['staged reply']
+saved http://127.0.0.2.example:24387
+> plain configured port 17487
+sending local-only-1 on 17487
+lavish-axi poll host=127.0.0.1 port=17487
+GET http://127.0.0.1:17487/api/poll HTTP 200
+exit 0   status: feedback
+  "",local-only-1,"",message,""
+saved http://128.0.0.1:24387
+> plain configured port 17487
+sending local-only-2 on 17487
+lavish-axi poll host=127.0.0.1 port=17487
+GET http://127.0.0.1:17487/api/poll HTTP 200
+exit 0   status: feedback
+  "",local-only-2,"",message,""
+saved http://[::2]:24387
+> plain configured port 17487
+sending local-only-3 on 17487
+lavish-axi poll host=127.0.0.1 port=17487
+GET http://127.0.0.1:17487/api/poll HTTP 200
+exit 0   status: feedback
+  "",local-only-3,"",message,""
+saved https://lavish.example.test:8443
+> plain configured port 17487
+sending local-only-4 on 17487
+lavish-axi poll host=127.0.0.1 port=17487
+GET http://127.0.0.1:17487/api/poll HTTP 200
+exit 0   status: feedback
+  "",local-only-4,"",message,""
+server stopped -15

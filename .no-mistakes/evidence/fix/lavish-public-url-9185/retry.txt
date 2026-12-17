@@ -1,0 +1,14 @@
+
+--- retry
+opened https://lavish.example.test/session/ad3598f74369de30 on 17487
+saved 127.0.0.1 18487
+> plain configured port 17487
+server stopped -15
+sending recovered on 17487
+lavish-axi poll host=127.0.0.1 port=18487
+GET http://127.0.0.1:18487/api/poll HTTP 200
+lavish-axi poll host=127.0.0.1 port=17487
+GET http://127.0.0.1:17487/api/poll HTTP 200
+exit 0   status: feedback
+  "",recovered,"",message,""
+server stopped -15
